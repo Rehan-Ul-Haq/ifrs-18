@@ -4,15 +4,15 @@
    Every page uses these names, never a colour of its own.
    ============================================================= */
 :root {
-  --brand: #14532d;        /* main colour: header, buttons, headings */
-  --brand-dark: #0b3a1f;   /* darker shade: links when hovered, active tab */
-  --brand-light: #e8f3ec;  /* pale tint: card highlights, ticked tasks */
+  --brand: #6b2457;        /* main colour: header, buttons, headings */
+  --brand-dark: #4a163b;   /* darker shade: links when hovered, active tab */
+  --brand-light: #f7eaf3;  /* pale tint: card highlights, ticked tasks */
   --on-brand: #ffffff;     /* text placed on top of the main colour */
   --background: #ffffff;   /* page background */
-  --surface: #f6f8f7;      /* background of cards and boxes */
-  --border: #cfdcd4;       /* thin lines around cards and boxes */
+  --surface: #f9f6f8;      /* background of cards and boxes */
+  --border: #dfcfda;       /* thin lines around cards and boxes */
   --text: #1a1a1a;         /* normal text */
-  --text-muted: #4d5a52;   /* smaller, quieter text such as source notes */
+  --text-muted: #5c4d57;   /* smaller, quieter text such as source notes */
 }
 
 /* =============================================================

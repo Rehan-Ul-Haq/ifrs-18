@@ -62,15 +62,15 @@ other file contains a colour, so changing a value there changes it everywhere on
 
 | Name | What it colours | Starting value |
 | --- | --- | --- |
-| `--brand` | Main colour: header, headings, buttons, links | `#14532d` (dark green) |
-| `--brand-dark` | Darker shade for hover and keyboard focus | `#0b3a1f` |
-| `--brand-light` | Pale tint for ticked tasks and note boxes | `#e8f3ec` |
+| `--brand` | Main colour: header, headings, buttons, links | `#6b2457` (plum) |
+| `--brand-dark` | Darker shade for hover and keyboard focus | `#4a163b` |
+| `--brand-light` | Pale tint for ticked tasks and note boxes | `#f7eaf3` |
 | `--on-brand` | Text on top of the main colour | `#ffffff` (white) |
 | `--background` | Page background | `#ffffff` |
-| `--surface` | Background of cards and the footer | `#f6f8f7` |
-| `--border` | Thin lines around cards | `#cfdcd4` |
+| `--surface` | Background of cards and the footer | `#f9f6f8` |
+| `--border` | Thin lines around cards | `#dfcfda` |
 | `--text` | Normal text | `#1a1a1a` |
-| `--text-muted` | Quieter text such as source notes | `#4d5a52` |
+| `--text-muted` | Quieter text such as source notes | `#5c4d57` |
 
 To try a navy theme, for example, change `--brand` to `#1e3a8a`, `--brand-dark` to `#172554`
 and `--brand-light` to `#e6ecf8`. Save the file and the browser updates while `npm run dev` is
